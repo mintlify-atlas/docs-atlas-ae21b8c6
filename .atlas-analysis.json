@@ -1,0 +1,101 @@
+{
+  "projectType": "api-service",
+  "projectName": "KnowMe AI",
+  "projectDescription": "A customizable chatbot API powered by Google Gemini LLM that dynamically answers questions about a user's career, skills, and background with DatoCMS integration.",
+  "theme": "mint",
+  "primaryColor": "#7C3AED",
+  "lightColor": null,
+  "darkColor": null,
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "quickstart"
+            ]
+          },
+          {
+            "group": "Core Concepts",
+            "pages": [
+              "core-concepts/architecture",
+              "core-concepts/data-sources",
+              "core-concepts/caching"
+            ]
+          },
+          {
+            "group": "Guides",
+            "pages": [
+              "guides/setup",
+              "guides/configuration",
+              "guides/deployment"
+            ]
+          },
+          {
+            "group": "Integrations",
+            "pages": [
+              "integrations/datocms",
+              "integrations/redis",
+              "integrations/langsmith"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "Overview",
+            "pages": [
+              "api-reference/introduction",
+              "api-reference/authentication"
+            ]
+          },
+          {
+            "group": "Endpoints",
+            "pages": [
+              "api-reference/endpoints/health",
+              "api-reference/endpoints/chat-complete",
+              "api-reference/endpoints/chat-stream"
+            ]
+          },
+          {
+            "group": "Models",
+            "pages": [
+              "api-reference/models/request-models",
+              "api-reference/models/response-models"
+            ]
+          },
+          {
+            "group": "Error Handling",
+            "pages": [
+              "api-reference/errors"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Google Gemini LLM integration with streaming support",
+    "Dynamic resume information retrieval from DatoCMS",
+    "Redis caching for improved performance",
+    "API key load balancing and rate limiting",
+    "LangSmith integration for monitoring and tracing",
+    "Docker support for containerized deployment",
+    "Complete and streaming chat response modes"
+  ],
+  "publicApiSurface": [
+    "GET /ping - Health check endpoint",
+    "POST /knowme-ai/api/chat/complete - Process chat query with complete response",
+    "POST /knowme-ai/api/chat/stream - Process chat query with streaming response",
+    "QueryRequest - Chat query request model",
+    "QueryResponse - Complete chat response model",
+    "StreamingResponse - Streaming chat response model",
+    "Message - Chat message model",
+    "ChatHistory - Chat conversation history model"
+  ]
+}
